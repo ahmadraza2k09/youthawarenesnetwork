@@ -1,7 +1,7 @@
 import { SectionHeader } from './SectionHeader';
 
 const FOUNDER_PHOTO_URL =
-  'https://res.cloudinary.com/zse1lija/image/upload/v1795586997/PXL_20261119_081326611.RAW-01.COVER_v0f1ft.jpg';
+  'https://res.cloudinary.com/zse1lija/image/upload/f_auto,q_auto,w_900/v1795586997/PXL_20261119_081326611.RAW-01.COVER_v0f1ft.jpg';
 
 export function FounderSection() {
   return (
@@ -21,6 +21,10 @@ export function FounderSection() {
                 <img
                   src={FOUNDER_PHOTO_URL}
                   alt="Muhammad Ahmad Raza — Founder of Youth Awareness Network"
+                  width={720}
+                  height={900}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover object-center"
                 />
               </div>

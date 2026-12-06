@@ -8,11 +8,13 @@ import { InitiativesSection } from './components/InitiativesSection';
 import { ActivitiesSection } from './components/ActivitiesSection';
 import { JoinSection } from './components/JoinSection';
 import { ContactSection } from './components/ContactSection';
+import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { ConsultationModal } from './components/ConsultationModal';
 import { WebsiteRequestModal } from './components/WebsiteRequestModal';
 
-const SECTION_IDS = ['home', 'about', 'founder', 'mission', 'initiatives', 'activities', 'join', 'contact'] as const;
+const SECTION_IDS = ['home', 'about', 'founder', 'mission', 'initiatives', 'activities', 'join', 'contact', 'faq'] as const;
+const DEFAULT_TITLE = 'Youth Awareness Network (YAN) — Free Youth Guidance & Opportunities';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('home');
@@ -109,6 +111,16 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    if (isConsultationModalOpen) {
+      document.title = 'Book Free Consultation | Youth Awareness Network (YAN)';
+    } else if (isWebsiteModalOpen) {
+      document.title = 'Digitizing for All — Request Free Digital Solution | Youth Awareness Network';
+    } else {
+      document.title = DEFAULT_TITLE;
+    }
+  }, [isConsultationModalOpen, isWebsiteModalOpen]);
+
+  useEffect(() => {
     const handleScroll = () => {
       const scrollPosition = window.scrollY + 100;
 
@@ -151,6 +163,7 @@ export default function App() {
         <ActivitiesSection />
         <JoinSection onContactClick={() => scrollToSection('contact')} />
         <ContactSection />
+        <FaqSection />
       </main>
 
       <Footer />

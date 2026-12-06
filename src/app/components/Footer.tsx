@@ -1,4 +1,4 @@
-import { Heart, Lightbulb, Mail, MessageCircle, MapPin, Linkedin, Instagram, Facebook, Youtube, Link } from 'lucide-react';
+import { Heart, Lightbulb, Mail, MessageCircle, MapPin, Globe, Linkedin, Instagram, Facebook, Youtube, Link } from 'lucide-react';
 import logoImage from '../../assets/logo.png';
 
 const SOCIAL_LINKS = [
@@ -18,6 +18,7 @@ const QUICK_LINKS = [
   { id: 'activities', label: 'Activities' },
   { id: 'join', label: 'Join Us' },
   { id: 'contact', label: 'Contact' },
+  { id: 'faq', label: 'FAQ' },
 ];
 
 export function Footer() {
@@ -27,7 +28,15 @@ export function Footer() {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-3">
-              <img src={logoImage} alt="YAN Logo" className="h-6 md:h-7 w-auto object-contain" />
+              <img
+                src={logoImage}
+                alt="Youth Awareness Network (YAN) Logo"
+                width={1317}
+                height={574}
+                loading="lazy"
+                decoding="async"
+                className="h-6 md:h-7 w-auto object-contain"
+              />
               <span className="font-bold text-xl">Youth Awareness Network</span>
             </div>
             <p className="text-gray-300 leading-relaxed mb-3">
@@ -92,6 +101,12 @@ export function Footer() {
                 <MapPin size={18} className="flex-shrink-0" />
                 <span>Pakistan</span>
               </li>
+              <li className="flex items-center gap-3">
+                <Globe size={18} className="flex-shrink-0" />
+                <a href="https://www.youthawarenessnetwork.org/" className="hover:text-white transition-colors break-all">
+                  www.youthawarenessnetwork.org
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -108,7 +123,7 @@ export function Footer() {
               <span>by Youth Awareness Network</span>
             </div>
           </div>
-          <p className="text-center text-gray-500 mt-4 text-xs">
+          <p suppressHydrationWarning className="text-center text-gray-500 mt-4 text-xs">
             © {new Date().getFullYear()} Youth Awareness Network. All rights reserved.
           </p>
         </div>

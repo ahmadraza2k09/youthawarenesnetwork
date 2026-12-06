@@ -388,7 +388,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
         {/* Bottom Banner */}
         <div className="bg-[#363636] text-white rounded-2xl p-6 sm:p-8 text-center shadow-sm flex flex-col md:flex-row items-center justify-between gap-5 md:gap-6">
           <div className="text-left max-w-2xl">
-            <h4 className="text-lg sm:text-xl font-bold mb-1">Need a website, management system, or digital solution?</h4>
+            <h3 className="text-lg sm:text-xl font-bold mb-1">Need a website, management system, or digital solution?</h3>
             <p className="text-gray-300 text-xs sm:text-sm">
               We collaborate with small businesses, educational institutions, clinics, and NGOs worldwide to provide free websites, systems, and digital support. Send a ready-made request via Email or WhatsApp.
             </p>

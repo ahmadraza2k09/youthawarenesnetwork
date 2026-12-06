@@ -41,18 +41,36 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex justify-between items-center gap-6">
-          <button onClick={() => handleNavClick('home')} className="flex items-center gap-3 shrink-0">
-            <img src={logoImage} alt="YAN Logo" className="h-4.5 md:h-5 w-auto object-contain" />
+          <a
+            href="#home"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('home');
+            }}
+            className="flex items-center gap-3 shrink-0"
+          >
+            <img
+              src={logoImage}
+              alt="Youth Awareness Network (YAN) Logo"
+              width={1317}
+              height={574}
+              decoding="async"
+              className="h-4.5 md:h-5 w-auto object-contain"
+            />
             <span className="font-semibold text-lg tracking-wide hidden sm:inline whitespace-nowrap">
               Youth Awareness Network
             </span>
-          </button>
+          </a>
 
-          <nav className="hidden xl:flex items-center gap-0.5">
+          <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-0.5">
             {NAV_ITEMS.map((item) => (
-              <button
+              <a
                 key={item.id}
-                onClick={() => handleNavClick(item.id)}
+                href={`#${item.id}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNavClick(item.id);
+                }}
                 className={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
                   activeSection === item.id
                     ? 'bg-white text-[#363636]'
@@ -60,23 +78,29 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 }`}
               >
                 {item.label}
-              </button>
+              </a>
             ))}
             <button
+              type="button"
               onClick={onBookConsultation}
               className="ml-2 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap bg-[#25D366] text-white hover:bg-[#20bd5a] transition-colors flex items-center gap-1.5 shadow-sm"
             >
               <MessageCircle size={16} /> Book Consultation
             </button>
-            <button
-              onClick={() => handleNavClick('join')}
+            <a
+              href="#join"
+              onClick={(e) => {
+                e.preventDefault();
+                handleNavClick('join');
+              }}
               className="ml-2 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap bg-white text-[#363636] hover:bg-gray-100 transition-colors"
             >
               Join Us
-            </button>
+            </a>
           </nav>
 
           <button
+            type="button"
             className="xl:hidden p-2 hover:bg-white/10 rounded-lg transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
@@ -86,8 +110,9 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
         </div>
 
         {mobileMenuOpen && (
-          <nav className="xl:hidden pb-4 flex flex-col gap-1 pt-4">
+          <nav aria-label="Mobile navigation" className="xl:hidden pb-4 flex flex-col gap-1 pt-4">
             <button
+              type="button"
               onClick={() => {
                 setMobileMenuOpen(false);
                 onBookConsultation();
@@ -97,9 +122,13 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
               <MessageCircle size={18} /> Book Consultation
             </button>
             {[...NAV_ITEMS, { id: 'join', label: 'Join Us' }].map((item) => (
-              <button
+              <a
                 key={item.id}
-                onClick={() => handleNavClick(item.id)}
+                href={`#${item.id}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleNavClick(item.id);
+                }}
                 className={`px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors ${
                   activeSection === item.id
                     ? 'bg-white text-[#363636]'
@@ -107,7 +136,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 }`}
               >
                 {item.label}
-              </button>
+              </a>
             ))}
           </nav>
         )}

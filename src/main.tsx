@@ -1,7 +1,11 @@
+import { createRoot, hydrateRoot } from 'react-dom/client';
+import App from './app/App.tsx';
+import './styles/index.css';
 
-  import { createRoot } from "react-dom/client";
-  import App from "./app/App.tsx";
-  import "./styles/index.css";
+const rootElement = document.getElementById('root')!;
 
-  createRoot(document.getElementById("root")!).render(<App />);
-  
+if (rootElement.firstElementChild) {
+  hydrateRoot(rootElement, <App />);
+} else {
+  createRoot(rootElement).render(<App />);
+}

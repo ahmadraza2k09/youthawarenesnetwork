@@ -15,7 +15,15 @@ export function HeroSection({ onJoinClick, onBookConsultation }: HeroSectionProp
       className="relative bg-gradient-to-br from-[#363636] to-[#4a4a4a] text-white py-28 px-6 lg:px-8"
     >
       <div className="max-w-4xl mx-auto text-center">
-        <img src={logoImage} alt="YAN Logo" className="h-10 md:h-14 w-auto mx-auto mb-3" />
+        <img
+          src={logoImage}
+          alt="Youth Awareness Network (YAN) Logo"
+          width={1317}
+          height={574}
+          fetchPriority="high"
+          decoding="async"
+          className="h-10 md:h-14 w-auto mx-auto mb-3"
+        />
 
         <h1 className="text-4xl md:text-6xl font-bold mb-3 leading-tight">
           Youth Awareness Network
