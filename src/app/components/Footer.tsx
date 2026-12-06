@@ -59,7 +59,7 @@ export function Footer() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={social.label}
-                      className="bg-white/10 p-2.5 rounded-lg border border-white/10 hover:bg-white hover:border-white transition-colors group"
+                      className="bg-white/10 p-2.5 rounded-none rounded-tl-lg rounded-br-lg border border-white/10 hover:bg-white hover:border-white transition-colors group"
                     >
                       <Icon className="text-white group-hover:text-[#363636] transition-colors" size={20} />
                     </a>

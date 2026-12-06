@@ -49,7 +49,7 @@ export function FaqSection() {
             <details
               key={item.question}
               open={idx === 0}
-              className="group bg-white rounded-xl border border-gray-200 px-5 sm:px-6 py-4 transition-shadow hover:shadow-sm"
+              className="group bg-white rounded-[3px] border border-gray-200 px-5 sm:px-6 py-4 transition-shadow hover:shadow-sm"
             >
               <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-[#1F2937] text-base sm:text-lg [&::-webkit-details-marker]:hidden">
                 <span>{item.question}</span>

@@ -60,7 +60,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
         />
 
         {/* Impact Section - Single Line */}
-        <div id="impact" className="bg-[#292626] text-white rounded-2xl p-6 sm:p-8 mb-10 md:mb-12 shadow-sm border border-gray-800">
+        <div id="impact" className="bg-[#292626] text-white rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 mb-10 md:mb-12 shadow-sm border border-gray-800">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center divide-y sm:divide-y-0 sm:divide-x divide-gray-700/60">
             <div className="pt-3 sm:pt-0">
               <div className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-1 font-sans tracking-tight">
@@ -99,15 +99,15 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 mb-10 md:mb-12">
           {/* Initiative 1: Digitizing for All */}
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+          <div className="bg-white rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-[#363636]/5 rounded-bl-full pointer-events-none transition-transform duration-300 group-hover:scale-110" />
             
             <div>
               <div className="mb-5 flex items-center justify-between">
-                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-xl text-white shadow-sm inline-block">
+                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-none rounded-tl-lg rounded-br-lg text-white shadow-sm inline-block">
                   <Globe size={26} />
                 </div>
-                <span className="inline-flex items-center gap-1 bg-[#363636]/10 text-[#363636] text-xs font-bold px-3 py-1.5 rounded-full">
+                <span className="inline-flex items-center gap-1 bg-[#363636]/10 text-[#363636] text-xs font-bold px-3 py-1.5 rounded-[3px]">
                   Free Digital Services
                 </span>
               </div>
@@ -121,13 +121,13 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
               </p>
 
               {/* Project Evolution Note */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-3 mb-4 text-xs text-gray-600 leading-relaxed">
+              <div className="bg-gray-50 border border-gray-200 rounded-[3px] p-3 mb-4 text-xs text-gray-600 leading-relaxed">
                 <span className="font-semibold text-[#1F2937]">Project Evolution: </span>
                 Previously focused on educational institutions and NGOs, the initiative has now expanded to support a wider range of organizations.
               </div>
 
               {/* Theme-styled Callout Box for Digital Solution Request */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-3.5 sm:p-4 mb-4">
+              <div className="bg-gray-50 border border-gray-200 rounded-none rounded-tl-xl rounded-br-xl p-3.5 sm:p-4 mb-4">
                 <h4 className="text-xs font-bold uppercase tracking-wider text-[#1F2937] mb-1 flex items-center gap-1.5">
                   <Globe size={14} className="text-[#363636]" />
                   Request a Digital Solution
@@ -138,13 +138,13 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                 <div className="flex flex-wrap gap-2">
                   <button
                     onClick={onOpenWebsiteRequest}
-                    className="inline-flex items-center gap-1.5 bg-[#363636] hover:bg-[#4a4a4a] text-white text-xs font-semibold px-3.5 py-2 rounded-lg transition-colors shadow-sm"
+                    className="inline-flex items-center gap-1.5 bg-[#363636] hover:bg-[#4a4a4a] text-white text-xs font-semibold px-3.5 py-2 rounded-none rounded-tl-lg rounded-br-lg transition-colors shadow-sm"
                   >
                     Customize & Request
                   </button>
                   <a
                     href={websiteEmailLink}
-                    className="inline-flex items-center gap-1.5 bg-white border border-gray-300 hover:bg-gray-100 text-[#1F2937] text-xs font-semibold px-3 py-2 rounded-lg transition-colors"
+                    className="inline-flex items-center gap-1.5 bg-white border border-gray-300 hover:bg-gray-100 text-[#1F2937] text-xs font-semibold px-3 py-2 rounded-[3px] transition-colors"
                   >
                     <Mail size={13} className="text-[#363636]" /> Email Request
                   </a>
@@ -152,7 +152,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                     href={websiteWhatsAppLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors"
+                    className="inline-flex items-center gap-1.5 bg-[#25D366] hover:bg-[#20bd5a] text-white text-xs font-semibold px-3 py-2 rounded-none rounded-tl-lg rounded-br-lg transition-colors"
                   >
                     <Send size={13} /> WhatsApp Request
                   </a>
@@ -160,7 +160,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
               </div>
 
               {/* Digital Services */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-3.5 sm:p-4 mb-4 space-y-2">
+              <div className="bg-gray-50 border border-gray-200 rounded-[3px] p-3.5 sm:p-4 mb-4 space-y-2">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#363636]">
                   <Layers size={14} className="text-[#363636]" />
                   Digital Services
@@ -182,7 +182,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
               </div>
 
               {/* Eligible Organizations */}
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-3.5 sm:p-4 mb-6 space-y-2">
+              <div className="bg-gray-50 border border-gray-200 rounded-[3px] p-3.5 sm:p-4 mb-6 space-y-2">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#363636]">
                   <Building2 size={14} className="text-[#363636]" />
                   Eligible Organizations
@@ -207,7 +207,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
             <div className="pt-2 border-t border-gray-100">
               <button
                 onClick={onOpenWebsiteRequest}
-                className="inline-flex items-center justify-center gap-2 w-full bg-[#363636] hover:bg-[#4a4a4a] text-white font-semibold py-3 px-4 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 w-full bg-[#363636] hover:bg-[#4a4a4a] text-white font-semibold py-3 px-4 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm transition-colors shadow-sm"
               >
                 <span>Request Digital Solution</span>
                 <Globe size={16} />
@@ -216,12 +216,12 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
           </div>
 
           {/* Initiative 2: SDGs Explorer */}
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+          <div className="bg-white rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-[#363636]/5 rounded-bl-full pointer-events-none transition-transform duration-300 group-hover:scale-110" />
 
             <div>
               <div className="mb-5">
-                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-xl text-white shadow-sm inline-block">
+                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-none rounded-tl-lg rounded-br-lg text-white shadow-sm inline-block">
                   <Compass size={26} />
                 </div>
               </div>
@@ -234,7 +234,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                 An interactive digital platform designed to explore and learn about the United Nations Sustainable Development Goals easily.
               </p>
 
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-3.5 sm:p-4 mb-6 space-y-2">
+              <div className="bg-gray-50 border border-gray-200 rounded-[3px] p-3.5 sm:p-4 mb-6 space-y-2">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#363636]">
                   <BookOpen size={14} className="text-[#363636]" />
                   Key Features
@@ -261,7 +261,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                 href="https://sdgexplorer.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 w-full bg-[#363636] hover:bg-[#4a4a4a] text-white font-semibold py-3 px-5 sm:py-3.5 sm:px-6 rounded-xl text-sm transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 w-full bg-[#363636] hover:bg-[#4a4a4a] text-white font-semibold py-3 px-5 sm:py-3.5 sm:px-6 rounded-none rounded-tl-lg rounded-br-lg text-sm transition-colors shadow-sm"
               >
                 <span>Visit SDGs Explorer</span>
                 <ArrowUpRight size={18} />
@@ -270,12 +270,12 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
           </div>
 
           {/* Initiative 3: Free Consulting & Awareness Sessions */}
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+          <div className="bg-white rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-[#363636]/5 rounded-bl-full pointer-events-none transition-transform duration-300 group-hover:scale-110" />
 
             <div>
               <div className="mb-5">
-                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-xl text-white shadow-sm inline-block">
+                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-none rounded-tl-lg rounded-br-lg text-white shadow-sm inline-block">
                   <MessageCircle size={26} />
                 </div>
               </div>
@@ -302,7 +302,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                   ].map((topic) => (
                     <div
                       key={topic}
-                      className="bg-gray-50 border border-gray-200 rounded-lg px-3 py-2 text-xs font-medium text-gray-700 flex items-center gap-2"
+                      className="bg-gray-50 border border-gray-200 rounded-[3px] px-3 py-2 text-xs font-medium text-gray-700 flex items-center gap-2"
                     >
                       <GraduationCap size={14} className="text-[#363636] flex-shrink-0" />
                       <span>{topic}</span>
@@ -315,14 +315,14 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
             <div className="pt-2 border-t border-gray-100 flex flex-col sm:flex-row gap-2.5">
               <button
                 onClick={onBookConsultation}
-                className="inline-flex items-center justify-center gap-2 flex-1 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold py-3 px-4 rounded-xl text-xs sm:text-sm transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 flex-1 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold py-3 px-4 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm transition-colors shadow-sm"
               >
                 <MessageCircle size={16} />
                 <span>Book Free Session</span>
               </button>
               <a
                 href={consultationEmailLink}
-                className="inline-flex items-center justify-center gap-1.5 bg-gray-100 hover:bg-gray-200 text-[#363636] font-semibold py-3 px-4 rounded-xl text-xs sm:text-sm transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 bg-gray-100 hover:bg-gray-200 text-[#363636] font-semibold py-3 px-4 rounded-[3px] text-xs sm:text-sm transition-colors"
               >
                 <Mail size={16} />
                 <span>Email Booking</span>
@@ -331,12 +331,12 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
           </div>
 
           {/* Initiative 4: Ready To Apply */}
-          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+          <div className="bg-white rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-[#363636]/5 rounded-bl-full pointer-events-none transition-transform duration-300 group-hover:scale-110" />
 
             <div>
               <div className="mb-5">
-                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-xl text-white shadow-sm inline-block">
+                <div className="bg-[#363636] p-3.5 sm:p-4 rounded-none rounded-tl-lg rounded-br-lg text-white shadow-sm inline-block">
                   <FileCheck size={26} />
                 </div>
               </div>
@@ -349,7 +349,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                 A free practice platform for students seeking opportunities abroad to draft applications, essays, financial aid forms, and personal statements.
               </p>
 
-              <div className="bg-gray-50 border border-gray-200 rounded-xl p-3.5 sm:p-4 mb-6 space-y-2">
+              <div className="bg-gray-50 border border-gray-200 rounded-[3px] p-3.5 sm:p-4 mb-6 space-y-2">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#363636]">
                   <FileText size={14} className="text-[#363636]" />
                   What You Can Practice:
@@ -376,7 +376,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
                 href="https://readytoapply.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 w-full bg-[#363636] hover:bg-[#4a4a4a] text-white font-semibold py-3 px-5 sm:py-3.5 sm:px-6 rounded-xl text-sm transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 w-full bg-[#363636] hover:bg-[#4a4a4a] text-white font-semibold py-3 px-5 sm:py-3.5 sm:px-6 rounded-none rounded-tl-lg rounded-br-lg text-sm transition-colors shadow-sm"
               >
                 <span>Visit Ready To Apply</span>
                 <ArrowUpRight size={18} />
@@ -386,7 +386,7 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
         </div>
 
         {/* Bottom Banner */}
-        <div className="bg-[#363636] text-white rounded-2xl p-6 sm:p-8 text-center shadow-sm flex flex-col md:flex-row items-center justify-between gap-5 md:gap-6">
+        <div className="bg-[#363636] text-white rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 text-center shadow-sm flex flex-col md:flex-row items-center justify-between gap-5 md:gap-6">
           <div className="text-left max-w-2xl">
             <h3 className="text-lg sm:text-xl font-bold mb-1">Need a website, management system, or digital solution?</h3>
             <p className="text-gray-300 text-xs sm:text-sm">
@@ -396,13 +396,13 @@ export function InitiativesSection({ onBookConsultation, onOpenWebsiteRequest }:
           <div className="flex flex-col sm:flex-row gap-2.5 w-full md:w-auto">
             <button
               onClick={onOpenWebsiteRequest}
-              className="inline-flex items-center justify-center gap-2 bg-white text-[#363636] hover:bg-gray-100 font-semibold px-5 py-3 rounded-xl text-xs sm:text-sm transition-colors whitespace-nowrap shadow-md"
+              className="inline-flex items-center justify-center gap-2 bg-white text-[#363636] hover:bg-gray-100 font-semibold px-5 py-3 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm transition-colors whitespace-nowrap shadow-md"
             >
               <Globe size={16} /> Request Digital Solution
             </button>
             <button
               onClick={onBookConsultation}
-              className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-5 py-3 rounded-xl text-xs sm:text-sm transition-colors whitespace-nowrap shadow-md"
+              className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-5 py-3 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm transition-colors whitespace-nowrap shadow-md"
             >
               <MessageCircle size={16} /> Book Free Session
             </button>

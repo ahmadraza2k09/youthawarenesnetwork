@@ -49,14 +49,14 @@ export function HeroSection({ onJoinClick, onBookConsultation }: HeroSectionProp
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <button
             onClick={onBookConsultation}
-            className="inline-flex items-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-lg font-semibold text-base hover:bg-[#20bd5a] transition-colors shadow-lg"
+            className="inline-flex items-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-none rounded-tl-xl rounded-br-xl font-semibold text-base hover:bg-[#20bd5a] transition-colors shadow-lg"
           >
             <MessageCircle size={20} />
             Book Free Consultation
           </button>
           <button
             onClick={onJoinClick}
-            className="inline-flex items-center gap-2 bg-white text-[#363636] px-8 py-4 rounded-lg font-semibold text-base hover:bg-gray-100 transition-colors shadow-lg"
+            className="inline-flex items-center gap-2 bg-white text-[#363636] px-8 py-4 rounded-none rounded-tl-xl rounded-br-xl font-semibold text-base hover:bg-gray-100 transition-colors shadow-lg"
           >
             Join Our Movement
             <ArrowRight size={20} />

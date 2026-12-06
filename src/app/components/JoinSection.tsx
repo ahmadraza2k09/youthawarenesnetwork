@@ -81,10 +81,10 @@ export function JoinSection({ onContactClick }: JoinSectionProps) {
             return (
               <div
                 key={card.title}
-                className="bg-white rounded-xl p-6 md:p-8 border border-gray-200 hover:shadow-md transition-shadow duration-200"
+                className="bg-white rounded-[3px] p-6 md:p-8 border border-gray-200 hover:shadow-md transition-shadow duration-200"
               >
                 <div className="flex justify-center mb-6">
-                  <div className="bg-[#363636] p-4 rounded-xl">
+                  <div className="bg-[#363636] p-4 rounded-none rounded-tl-lg rounded-br-lg">
                     <Icon className="text-white" size={32} />
                   </div>
                 </div>
@@ -102,14 +102,14 @@ export function JoinSection({ onContactClick }: JoinSectionProps) {
           })}
         </div>
 
-        <div className="max-w-2xl mx-auto bg-white rounded-xl p-5 sm:p-8 md:p-10 border border-gray-200">
+        <div className="max-w-2xl mx-auto bg-white rounded-none rounded-tl-2xl rounded-br-2xl p-5 sm:p-8 md:p-10 border border-gray-200">
           <div className="text-center mb-8">
             <h3 className="text-2xl font-bold text-[#1F2937] mb-2">Application Form</h3>
             <p className="text-gray-600">Fill out the form below to join our network</p>
           </div>
 
           {isSubmitted ? (
-            <div className="bg-[#363636] text-white rounded-xl p-10 text-center">
+            <div className="bg-[#363636] text-white rounded-none rounded-tl-xl rounded-br-xl p-10 text-center">
               <div className="flex justify-center mb-4">
                 <Heart className="text-white" size={48} />
               </div>
@@ -134,7 +134,7 @@ export function JoinSection({ onContactClick }: JoinSectionProps) {
                     value={formData[field.name as keyof typeof formData]}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 rounded-lg border border-gray-300 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-colors"
+                    className="w-full px-4 py-3 rounded-[3px] border border-gray-300 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-colors"
                     placeholder={field.placeholder}
                   />
                 </div>
@@ -151,7 +151,7 @@ export function JoinSection({ onContactClick }: JoinSectionProps) {
                   onChange={handleChange}
                   required
                   rows={5}
-                  className="w-full px-4 py-3 rounded-lg border border-gray-300 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-colors resize-none"
+                  className="w-full px-4 py-3 rounded-[3px] border border-gray-300 text-gray-800 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-colors resize-none"
                   placeholder="Tell us about your motivation, skills, and how you'd like to contribute to YAN..."
                 />
               </div>
@@ -159,7 +159,7 @@ export function JoinSection({ onContactClick }: JoinSectionProps) {
               <div className="text-center pt-2">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 bg-[#363636] text-white px-10 py-3.5 rounded-lg font-semibold hover:bg-[#4a4a4a] transition-colors"
+                  className="inline-flex items-center gap-2 bg-[#363636] text-white px-10 py-3.5 rounded-none rounded-tl-lg rounded-br-lg font-semibold hover:bg-[#4a4a4a] transition-colors"
                 >
                   Submit Application
                   <ArrowRight size={20} />

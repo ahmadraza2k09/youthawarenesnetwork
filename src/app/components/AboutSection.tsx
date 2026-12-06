@@ -29,7 +29,7 @@ export function AboutSection() {
           subtitle="Discover the story behind our mission to empower and inspire the next generation."
         />
 
-        <div className="bg-gray-50 p-6 sm:p-8 md:p-10 rounded-xl border border-gray-200 mb-12 sm:mb-16 max-w-4xl mx-auto">
+        <div className="bg-gray-50 p-6 sm:p-8 md:p-10 rounded-none rounded-tl-2xl rounded-br-2xl border border-gray-200 mb-12 sm:mb-16 max-w-4xl mx-auto">
           <p className="text-gray-700 text-base sm:text-lg mb-4 leading-relaxed text-center">
             <span className="text-[#363636] font-semibold">Youth Awareness Network (YAN)</span> is a youth led initiative providing free guidance, awareness, and global opportunities for students to build strong career paths.
           </p>
@@ -44,10 +44,10 @@ export function AboutSection() {
             return (
               <div
                 key={pillar.title}
-                className="bg-white rounded-xl p-8 text-center border border-gray-200 hover:shadow-md transition-shadow duration-200"
+                className="bg-white rounded-[3px] p-8 text-center border border-gray-200 hover:shadow-md transition-shadow duration-200"
               >
                 <div className="flex justify-center mb-6">
-                  <div className="bg-[#363636] p-4 rounded-xl">
+                  <div className="bg-[#363636] p-4 rounded-none rounded-tl-lg rounded-br-lg">
                     <Icon className="text-white" size={32} />
                   </div>
                 </div>

@@ -40,10 +40,10 @@ export function MissionSection() {
             return (
               <div
                 key={mission.title}
-                className="bg-white rounded-xl p-8 text-center border border-gray-200 hover:shadow-md transition-shadow duration-200"
+                className="bg-white rounded-[3px] p-8 text-center border border-gray-200 hover:shadow-md transition-shadow duration-200"
               >
                 <div className="flex justify-center mb-5">
-                  <div className="bg-[#363636] p-4 rounded-xl">
+                  <div className="bg-[#363636] p-4 rounded-none rounded-tl-lg rounded-br-lg">
                     <Icon className="text-white" size={28} />
                   </div>
                 </div>

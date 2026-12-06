@@ -94,13 +94,13 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
       />
 
       {/* Modal Card */}
-      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden z-10 my-auto flex flex-col max-h-[90vh] sm:max-h-[85vh]">
+      <div className="relative w-full max-w-2xl bg-white rounded-none rounded-tl-2xl rounded-br-2xl shadow-2xl border border-gray-200 overflow-hidden z-10 my-auto flex flex-col max-h-[90vh] sm:max-h-[85vh]">
         
         {/* Modal Header */}
         <div className="bg-[#292626] text-white p-4 sm:p-6 relative flex-shrink-0">
           <button
             onClick={onClose}
-            className="absolute top-3.5 right-3.5 sm:top-5 sm:right-5 p-2 rounded-full text-gray-300 hover:text-white hover:bg-white/10 transition-colors"
+            className="absolute top-3.5 right-3.5 sm:top-5 sm:right-5 p-2 rounded-[3px] text-gray-300 hover:text-white hover:bg-white/10 transition-colors"
             aria-label="Close modal"
           >
             <X size={20} />
@@ -122,7 +122,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
         {/* Modal Body */}
         {lastAction ? (
           <div className="p-6 sm:p-10 text-center bg-gray-50 flex-1 flex flex-col items-center justify-center">
-            <div className="w-14 h-14 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-4 border border-green-200">
+            <div className="w-14 h-14 bg-green-100 text-green-600 rounded-none rounded-tl-xl rounded-br-xl flex items-center justify-center mb-4 border border-green-200">
               <CheckCircle size={32} />
             </div>
             <h3 className="text-xl font-bold text-[#1F2937] mb-2 font-sans">
@@ -136,7 +136,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
             <div className="flex flex-col sm:flex-row gap-3">
               <a
                 href={`mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(getEmailSubject())}&body=${encodeURIComponent(generateMessage())}`}
-                className="inline-flex items-center justify-center gap-2 bg-[#292626] hover:bg-[#4a4a4a] text-white font-semibold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-md"
+                className="inline-flex items-center justify-center gap-2 bg-[#292626] hover:bg-[#4a4a4a] text-white font-semibold px-5 py-2.5 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm transition-colors shadow-md"
               >
                 <Mail size={16} /> Open Email
               </a>
@@ -144,13 +144,13 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                 href={`https://wa.me/${TARGET_WHATSAPP}?text=${encodeURIComponent(generateMessage())}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition-colors shadow-md"
+                className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-5 py-2.5 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm transition-colors shadow-md"
               >
                 <MessageSquare size={16} /> Open WhatsApp
               </a>
               <button
                 onClick={() => setLastAction(null)}
-                className="inline-flex items-center justify-center gap-1.5 bg-gray-200 hover:bg-gray-300 text-[#1F2937] font-semibold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition-colors"
+                className="inline-flex items-center justify-center gap-1.5 bg-gray-200 hover:bg-gray-300 text-[#1F2937] font-semibold px-4 py-2.5 rounded-[3px] text-xs sm:text-sm transition-colors"
               >
                 Edit Details
               </button>
@@ -160,7 +160,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
           <form className="p-4 sm:p-6 space-y-3.5 sm:space-y-4 overflow-y-auto flex-1">
             
             {/* Eligible Organizations Note */}
-            <div className="bg-gray-50 border border-gray-200 rounded-xl p-3 text-xs text-gray-600">
+            <div className="bg-gray-50 border border-gray-200 rounded-[3px] p-3 text-xs text-gray-600">
               <span className="font-semibold text-[#1F2937]">Eligible Organizations:</span> Small Businesses · Educational Institutions · Hospitals and Clinics · NGOs and Community Organizations
             </div>
 
@@ -176,7 +176,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                   placeholder="e.g. Acme Clinic / Hope Grammar School / Al-Khidmat"
                   value={formData.orgName}
                   onChange={(e) => setFormData({ ...formData, orgName: e.target.value })}
-                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
+                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
                 />
               </div>
 
@@ -187,7 +187,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                 <select
                   value={formData.orgType}
                   onChange={(e) => setFormData({ ...formData, orgType: e.target.value })}
-                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all font-sans"
+                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all font-sans"
                 >
                   {ORGANIZATION_TYPES.map((type) => (
                     <option key={type} value={type}>
@@ -210,7 +210,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                   placeholder="e.g. Your Name / Designation"
                   value={formData.contactName}
                   onChange={(e) => setFormData({ ...formData, contactName: e.target.value })}
-                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
+                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
                 />
               </div>
 
@@ -223,7 +223,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                   placeholder="e.g. Lahore, Pakistan or Country"
                   value={formData.location}
                   onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
+                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
                 />
               </div>
             </div>
@@ -239,7 +239,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                   placeholder="organization@example.com"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
+                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
                 />
               </div>
 
@@ -252,7 +252,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                   placeholder="+92 3XX XXXXXXX"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
+                  className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all placeholder:text-gray-400 font-sans"
                 />
               </div>
             </div>
@@ -265,7 +265,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
               <select
                 value={formData.service}
                 onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all font-sans"
+                className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all font-sans"
               >
                 {DIGITAL_SERVICES.map((srv) => (
                   <option key={srv} value={srv}>
@@ -285,7 +285,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                 placeholder="Describe what your organization needs (website features, management system modules, or digital assistance)..."
                 value={formData.details}
                 onChange={(e) => setFormData({ ...formData, details: e.target.value })}
-                className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all resize-none placeholder:text-gray-400 font-sans min-h-[64px]"
+                className="w-full px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-[3px] border border-gray-300 bg-white text-[#1F2937] text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#363636]/20 focus:border-[#363636] transition-all resize-none placeholder:text-gray-400 font-sans min-h-[64px]"
               />
             </div>
 
@@ -298,7 +298,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                 <button
                   type="button"
                   onClick={handleSendEmail}
-                  className="inline-flex items-center justify-center gap-2 bg-[#292626] hover:bg-[#4a4a4a] text-white font-semibold px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm shadow-md transition-colors"
+                  className="inline-flex items-center justify-center gap-2 bg-[#292626] hover:bg-[#4a4a4a] text-white font-semibold px-4 py-2.5 sm:py-3 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm shadow-md transition-colors"
                 >
                   <Mail size={16} />
                   Send via Email
@@ -306,7 +306,7 @@ Sent via YAN Official Website (${TARGET_EMAIL})`;
                 <button
                   type="button"
                   onClick={handleSendWhatsApp}
-                  className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-4 py-2.5 sm:py-3 rounded-xl text-xs sm:text-sm shadow-md transition-colors"
+                  className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-semibold px-4 py-2.5 sm:py-3 rounded-none rounded-tl-lg rounded-br-lg text-xs sm:text-sm shadow-md transition-colors"
                 >
                   <Send size={16} />
                   Send via WhatsApp

@@ -71,7 +71,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                   e.preventDefault();
                   handleNavClick(item.id);
                 }}
-                className={`px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors ${
+                className={`px-3 py-2 rounded-none rounded-tl-md rounded-br-md text-sm font-medium whitespace-nowrap transition-colors ${
                   activeSection === item.id
                     ? 'bg-white text-[#363636]'
                     : 'text-gray-200 hover:bg-white/10 hover:text-white'
@@ -83,7 +83,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
             <button
               type="button"
               onClick={onBookConsultation}
-              className="ml-2 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap bg-[#25D366] text-white hover:bg-[#20bd5a] transition-colors flex items-center gap-1.5 shadow-sm"
+              className="ml-2 px-4 py-2 rounded-none rounded-tl-lg rounded-br-lg text-sm font-semibold whitespace-nowrap bg-[#25D366] text-white hover:bg-[#20bd5a] transition-colors flex items-center gap-1.5 shadow-sm"
             >
               <MessageCircle size={16} /> Book Consultation
             </button>
@@ -93,7 +93,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 e.preventDefault();
                 handleNavClick('join');
               }}
-              className="ml-2 px-4 py-2 rounded-lg text-sm font-semibold whitespace-nowrap bg-white text-[#363636] hover:bg-gray-100 transition-colors"
+              className="ml-2 px-4 py-2 rounded-none rounded-tl-lg rounded-br-lg text-sm font-semibold whitespace-nowrap bg-white text-[#363636] hover:bg-gray-100 transition-colors"
             >
               Join Us
             </a>
@@ -101,7 +101,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
 
           <button
             type="button"
-            className="xl:hidden p-2 hover:bg-white/10 rounded-lg transition-colors"
+            className="xl:hidden p-2 hover:bg-white/10 rounded-[3px] transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -117,7 +117,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 setMobileMenuOpen(false);
                 onBookConsultation();
               }}
-              className="px-4 py-3 rounded-lg text-left text-sm font-semibold bg-[#25D366] text-white flex items-center gap-2 mb-1"
+              className="px-4 py-3 rounded-none rounded-tl-lg rounded-br-lg text-left text-sm font-semibold bg-[#25D366] text-white flex items-center gap-2 mb-1"
             >
               <MessageCircle size={18} /> Book Consultation
             </button>
@@ -129,7 +129,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                   e.preventDefault();
                   handleNavClick(item.id);
                 }}
-                className={`px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors ${
+                className={`px-4 py-3 rounded-[3px] text-left text-sm font-medium transition-colors ${
                   activeSection === item.id
                     ? 'bg-white text-[#363636]'
                     : 'text-gray-200 hover:bg-white/10'
