@@ -26,7 +26,7 @@ const MISSIONS = [
 
 export function MissionSection() {
   return (
-    <section id="mission" className="py-24 md:py-28 px-6 lg:px-8 paper-surface border-t border-[#D5CBB8]">
+    <section id="mission" className="py-24 md:py-28 px-6 lg:px-8 bg-white border-t border-gray-200">
       <div className="max-w-7xl mx-auto">
         <SectionHeader
           eyebrow="Our Purpose"
@@ -40,15 +40,15 @@ export function MissionSection() {
             return (
               <div
                 key={mission.title}
-                className="paper-card-hover rounded-[3px] p-8 text-center"
+                className="bg-white rounded-[3px] p-8 text-center border border-gray-200 hover:shadow-md transition-shadow duration-200"
               >
                 <div className="flex justify-center mb-5">
-                  <div className="bg-[#2B2824] p-4 rounded-none rounded-tl-lg rounded-br-lg shadow-[2px_2px_0_0_#D5CBB8]">
-                    <Icon className="text-[#FBF9F4]" size={28} />
+                  <div className="bg-[#363636] p-4 rounded-none rounded-tl-lg rounded-br-lg">
+                    <Icon className="text-white" size={28} />
                   </div>
                 </div>
-                <h3 className="text-[#1F1D1A] text-xl font-bold mb-2">{mission.title}</h3>
-                <p className="text-[#575148] leading-relaxed">{mission.description}</p>
+                <h3 className="text-[#1F2937] text-xl font-bold mb-2">{mission.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{mission.description}</p>
               </div>
             );
           })}
