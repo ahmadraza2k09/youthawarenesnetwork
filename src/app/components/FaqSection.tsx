@@ -34,7 +34,7 @@ export function FaqSection() {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="scroll-mt-20 py-16 md:py-24 px-4 sm:px-6 lg:px-8 bg-gray-50 border-t border-gray-200"
+      className="scroll-mt-20 py-16 md:py-24 px-4 sm:px-6 lg:px-8 paper-surface-alt border-t border-[#D5CBB8]"
     >
       <div className="max-w-4xl mx-auto">
         <SectionHeader
@@ -44,22 +44,22 @@ export function FaqSection() {
           titleId="faq-heading"
         />
 
-        <div className="space-y-3">
+        <div className="space-y-3.5">
           {FAQS.map((item, idx) => (
             <details
               key={item.question}
               open={idx === 0}
-              className="group bg-white rounded-[3px] border border-gray-200 px-5 sm:px-6 py-4 transition-shadow hover:shadow-sm"
+              className="group paper-card-hover rounded-[3px] px-5 sm:px-6 py-4"
             >
-              <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-[#1F2937] text-base sm:text-lg [&::-webkit-details-marker]:hidden">
+              <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-[#1F1D1A] text-base sm:text-lg [&::-webkit-details-marker]:hidden">
                 <span>{item.question}</span>
                 <ChevronDown
                   size={20}
-                  className="text-gray-500 flex-shrink-0 transition-transform duration-200 group-open:rotate-180"
+                  className="text-[#5C554B] flex-shrink-0 transition-transform duration-200 group-open:rotate-180"
                   aria-hidden="true"
                 />
               </summary>
-              <p className="mt-3 pt-3 border-t border-gray-100 text-gray-600 text-sm sm:text-base leading-relaxed">
+              <p className="mt-3 pt-3 border-t border-[#E2D9C8] text-[#575148] text-sm sm:text-base leading-relaxed">
                 {item.answer}
               </p>
             </details>

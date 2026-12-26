@@ -35,7 +35,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
 
   return (
     <header
-      className={`bg-[#363636] text-white sticky top-0 z-50 transition-shadow duration-200 ${
+      className={`bg-[#262420] text-[#FBF9F4] border-b border-[#3D3831] sticky top-0 z-50 transition-shadow duration-200 ${
         scrolled ? 'shadow-lg py-3' : 'py-4'
       }`}
     >
@@ -73,8 +73,8 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 }}
                 className={`px-3 py-2 rounded-none rounded-tl-md rounded-br-md text-sm font-medium whitespace-nowrap transition-colors ${
                   activeSection === item.id
-                    ? 'bg-white text-[#363636]'
-                    : 'text-gray-200 hover:bg-white/10 hover:text-white'
+                    ? 'bg-[#FBF9F4] text-[#262420]'
+                    : 'text-[#E4DEC9] hover:bg-[#FBF9F4]/10 hover:text-[#FBF9F4]'
                 }`}
               >
                 {item.label}
@@ -93,7 +93,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 e.preventDefault();
                 handleNavClick('join');
               }}
-              className="ml-2 px-4 py-2 rounded-none rounded-tl-lg rounded-br-lg text-sm font-semibold whitespace-nowrap bg-white text-[#363636] hover:bg-gray-100 transition-colors"
+              className="ml-2 px-4 py-2 rounded-none rounded-tl-lg rounded-br-lg text-sm font-semibold whitespace-nowrap bg-[#FBF9F4] text-[#262420] hover:bg-[#EFE9DB] transition-colors"
             >
               Join Us
             </a>
@@ -101,7 +101,7 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
 
           <button
             type="button"
-            className="xl:hidden p-2 hover:bg-white/10 rounded-[3px] transition-colors"
+            className="xl:hidden p-2 hover:bg-[#FBF9F4]/10 rounded-[3px] transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -131,8 +131,8 @@ export function Header({ activeSection, onNavigate, onBookConsultation }: Header
                 }}
                 className={`px-4 py-3 rounded-[3px] text-left text-sm font-medium transition-colors ${
                   activeSection === item.id
-                    ? 'bg-white text-[#363636]'
-                    : 'text-gray-200 hover:bg-white/10'
+                    ? 'bg-[#FBF9F4] text-[#262420]'
+                    : 'text-[#E4DEC9] hover:bg-[#FBF9F4]/10'
                 }`}
               >
                 {item.label}

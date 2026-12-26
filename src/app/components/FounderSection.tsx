@@ -48,7 +48,7 @@ const FOUNDER_LINKS = [
 
 export function FounderSection() {
   return (
-    <section id="founder" className="scroll-mt-20 py-24 md:py-28 px-6 lg:px-8 bg-gray-50 border-t border-gray-200">
+    <section id="founder" className="scroll-mt-20 py-24 md:py-28 px-6 lg:px-8 paper-surface-alt border-t border-[#D5CBB8]">
       <div className="max-w-7xl mx-auto">
         <SectionHeader
           eyebrow="Founder's Message"
@@ -56,39 +56,41 @@ export function FounderSection() {
           subtitle="Meet the vision and commitment driving Youth Awareness Network forward."
         />
 
-        <div className="max-w-5xl mx-auto bg-white rounded-none rounded-tl-2xl rounded-br-2xl border border-gray-200 shadow-sm p-6 sm:p-8 md:p-10">
+        <div className="max-w-5xl mx-auto paper-card rounded-none rounded-tl-2xl rounded-br-2xl p-6 sm:p-8 md:p-10">
           <div className="grid md:grid-cols-12 gap-8 md:gap-10 items-center">
-            {/* Founder Portrait */}
+            {/* Founder Portrait (Matted archival photo style) */}
             <div className="md:col-span-5">
-              <div className="aspect-[3/4] max-w-xs mx-auto md:max-w-none w-full rounded-[3px] overflow-hidden bg-gray-100 border border-gray-200">
-                <img
-                  src={FOUNDER_PHOTO_URL}
-                  alt="Muhammad Ahmad Raza — Founder of Youth Awareness Network"
-                  width={900}
-                  height={1189}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-full h-full object-cover object-top"
-                />
+              <div className="max-w-xs mx-auto md:max-w-none w-full bg-[#EFE9DB] p-2.5 rounded-[3px] border border-[#CFC3AE] shadow-[3px_3px_0_0_#DDD3C0]">
+                <div className="aspect-[3/4] w-full rounded-[2px] overflow-hidden bg-[#E5DEC9] border border-[#D5CBB8]">
+                  <img
+                    src={FOUNDER_PHOTO_URL}
+                    alt="Muhammad Ahmad Raza — Founder of Youth Awareness Network"
+                    width={900}
+                    height={1189}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
               </div>
             </div>
 
             {/* Single Paragraph Bio & Formal Links */}
             <div className="md:col-span-7">
-              <h3 className="text-2xl sm:text-3xl font-bold text-[#1F2937] mb-1">
+              <h3 className="text-2xl sm:text-3xl font-bold text-[#1F1D1A] mb-1">
                 Muhammad Ahmad Raza
               </h3>
-              <p className="text-sm font-medium text-gray-500 mb-5">
+              <p className="text-sm font-medium text-[#5C554B] mb-5">
                 Founder, Youth Awareness Network · Pakistan
               </p>
 
-              <p className="text-gray-700 text-base sm:text-[17px] leading-relaxed">
-                <strong className="text-[#1F2937] font-semibold">Muhammad Ahmad Raza</strong> is a 17-year-old student, youth leader, and technology enthusiast from Pakistan. He is the founder of <strong className="text-[#1F2937] font-semibold">Youth Awareness Network (YAN)</strong>, built on a simple belief: every young person should have access to knowledge, opportunities, and the tools they need to grow. He has also founded{' '}
+              <p className="text-[#3B3630] text-base sm:text-[17px] leading-relaxed">
+                <strong className="text-[#1F1D1A] font-semibold">Muhammad Ahmad Raza</strong> is a 17-year-old student, youth leader, and technology enthusiast from Pakistan. He is the founder of <strong className="text-[#1F1D1A] font-semibold">Youth Awareness Network (YAN)</strong>, built on a simple belief: every young person should have access to knowledge, opportunities, and the tools they need to grow. He has also founded{' '}
                 <a
                   href="https://www.ahmadmart.store/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-semibold text-[#1F2937] underline decoration-[#363636]/45 underline-offset-4 hover:text-[#363636] hover:decoration-[#363636] transition-colors"
+                  className="font-semibold text-[#1F1D1A] underline decoration-[#2B2824]/45 underline-offset-4 hover:text-[#2B2824] hover:decoration-[#2B2824] transition-colors"
                 >
                   Ahmad Mart
                 </a>
@@ -97,15 +99,15 @@ export function FounderSection() {
                   href="https://credento.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-semibold text-[#1F2937] underline decoration-[#363636]/45 underline-offset-4 hover:text-[#363636] hover:decoration-[#363636] transition-colors"
+                  className="font-semibold text-[#1F1D1A] underline decoration-[#2B2824]/45 underline-offset-4 hover:text-[#2B2824] hover:decoration-[#2B2824] transition-colors"
                 >
                   Credento
                 </a>
-                , a student networking platform that helps young people connect, share their abilities, and collaborate with like-minded peers. His vision is to use <strong className="text-[#1F2937] font-semibold">knowledge, technology, and collaboration to turn opportunities into real change</strong>, especially for young people and organisations who may not have easy access to them. Ahmad has been recognised as a <strong className="text-[#1F2937] font-semibold">Top 100 Emerging Innovator by the University of Delaware</strong> and a <strong className="text-[#1F2937] font-semibold">Top 100 Global Student Leader by Volunteer Force Pakistan</strong>, and he is also an alumnus of the <strong className="text-[#1F2937] font-semibold">U.S. Department of State’s English Access Microscholarship Program</strong>. Through YAN, he continues to learn, build, and create opportunities for others.
+                , a student networking platform that helps young people connect, share their abilities, and collaborate with like-minded peers. His vision is to use <strong className="text-[#1F1D1A] font-semibold">knowledge, technology, and collaboration to turn opportunities into real change</strong>, especially for young people and organisations who may not have easy access to them. Ahmad has been recognised as a <strong className="text-[#1F1D1A] font-semibold">Top 100 Emerging Innovator by the University of Delaware</strong> and a <strong className="text-[#1F1D1A] font-semibold">Top 100 Global Student Leader by Volunteer Force Pakistan</strong>, and he is also an alumnus of the <strong className="text-[#1F1D1A] font-semibold">U.S. Department of State’s English Access Microscholarship Program</strong>. Through YAN, he continues to learn, build, and create opportunities for others.
               </p>
 
-              <div className="mt-6 pt-5 border-t border-gray-200 flex flex-wrap items-center justify-between gap-4">
-                <span className="text-xs font-semibold uppercase tracking-widest text-gray-500">
+              <div className="mt-6 pt-5 border-t border-[#D5CBB8] flex flex-wrap items-center justify-between gap-4">
+                <span className="text-xs font-semibold uppercase tracking-widest text-[#5C554B]">
                   Official Profiles &amp; Portfolio
                 </span>
                 <div className="flex items-center gap-2.5">
@@ -117,7 +119,7 @@ export function FounderSection() {
                       rel="noopener noreferrer"
                       aria-label={item.label}
                       title={item.label}
-                      className="inline-flex items-center justify-center w-10 h-10 bg-[#363636] text-white rounded-none rounded-tl-lg rounded-br-lg hover:bg-[#1F2937] transition-colors shadow-xs"
+                      className="inline-flex items-center justify-center w-10 h-10 bg-[#2B2824] text-[#FBF9F4] rounded-none rounded-tl-lg rounded-br-lg hover:bg-[#1A1815] transition-colors shadow-[2px_2px_0_0_#D5CBB8]"
                     >
                       {item.icon}
                     </a>

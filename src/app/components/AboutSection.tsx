@@ -21,7 +21,7 @@ const PILLARS = [
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-24 md:py-28 px-6 lg:px-8 bg-white">
+    <section id="about" className="py-24 md:py-28 px-6 lg:px-8 paper-surface">
       <div className="max-w-7xl mx-auto">
         <SectionHeader
           eyebrow="Who We Are"
@@ -29,11 +29,11 @@ export function AboutSection() {
           subtitle="Discover the story behind our mission to empower and inspire the next generation."
         />
 
-        <div className="bg-gray-50 p-6 sm:p-8 md:p-10 rounded-none rounded-tl-2xl rounded-br-2xl border border-gray-200 mb-12 sm:mb-16 max-w-4xl mx-auto">
-          <p className="text-gray-700 text-base sm:text-lg mb-4 leading-relaxed text-center">
-            <span className="text-[#363636] font-semibold">Youth Awareness Network (YAN)</span> is a youth led initiative providing free guidance, awareness, and global opportunities for students to build strong career paths.
+        <div className="paper-card border-l-4 border-l-[#2B2824] p-6 sm:p-8 md:p-10 rounded-none rounded-tl-2xl rounded-br-2xl mb-12 sm:mb-16 max-w-4xl mx-auto">
+          <p className="text-[#3B3630] text-base sm:text-lg mb-4 leading-relaxed text-center">
+            <span className="text-[#1F1D1A] font-semibold">Youth Awareness Network (YAN)</span> is a youth led initiative providing free guidance, awareness, and global opportunities for students to build strong career paths.
           </p>
-          <p className="font-accent text-[#363636] text-xl sm:text-2xl font-semibold text-center">
+          <p className="font-accent text-[#2B2824] text-xl sm:text-2xl font-semibold text-center">
             Lead by Youth to Lead Youth
           </p>
         </div>
@@ -44,15 +44,15 @@ export function AboutSection() {
             return (
               <div
                 key={pillar.title}
-                className="bg-white rounded-[3px] p-8 text-center border border-gray-200 hover:shadow-md transition-shadow duration-200"
+                className="paper-card-hover rounded-[3px] p-8 text-center"
               >
                 <div className="flex justify-center mb-6">
-                  <div className="bg-[#363636] p-4 rounded-none rounded-tl-lg rounded-br-lg">
-                    <Icon className="text-white" size={32} />
+                  <div className="bg-[#2B2824] p-4 rounded-none rounded-tl-lg rounded-br-lg shadow-[2px_2px_0_0_#D5CBB8]">
+                    <Icon className="text-[#FBF9F4]" size={32} />
                   </div>
                 </div>
-                <h3 className="text-[#1F2937] text-xl font-bold mb-3">{pillar.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{pillar.description}</p>
+                <h3 className="text-[#1F1D1A] text-xl font-bold mb-3">{pillar.title}</h3>
+                <p className="text-[#575148] leading-relaxed">{pillar.description}</p>
               </div>
             );
           })}

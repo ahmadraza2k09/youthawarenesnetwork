@@ -2,29 +2,29 @@
 
 :root {
   --font-size: 16px;
-  --background: #ffffff;
-  --foreground: oklch(0.145 0 0);
-  --card: #ffffff;
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: #030213;
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.95 0.0058 264.53);
-  --secondary-foreground: #030213;
-  --muted: #ececf0;
-  --muted-foreground: #717182;
-  --accent: #e9ebef;
-  --accent-foreground: #030213;
-  --destructive: #d4183d;
+  --background: #F7F3EA;
+  --foreground: #1F1D1A;
+  --card: #FBF9F4;
+  --card-foreground: #1F1D1A;
+  --popover: #FBF9F4;
+  --popover-foreground: #1F1D1A;
+  --primary: #2B2824;
+  --primary-foreground: #FBF9F4;
+  --secondary: #EFE9DB;
+  --secondary-foreground: #1F1D1A;
+  --muted: #EFE9DB;
+  --muted-foreground: #5C554B;
+  --accent: #E8E0CF;
+  --accent-foreground: #1F1D1A;
+  --destructive: #b91c1c;
   --destructive-foreground: #ffffff;
-  --border: rgba(0, 0, 0, 0.1);
+  --border: #D5CBB8;
   --input: transparent;
-  --input-background: #f3f3f5;
+  --input-background: #FDFCF9;
   --switch-background: #cbced4;
   --font-weight-medium: 500;
   --font-weight-normal: 400;
-  --ring: oklch(0.708 0 0);
+  --ring: #2B2824;
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -181,5 +181,73 @@
     font-size: var(--text-base);
     font-weight: var(--font-weight-normal);
     line-height: 1.5;
+  }
+}
+
+/* Tactile editorial paper system */
+@layer components {
+  .paper-grain-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+  }
+
+  .paper-surface {
+    background-color: #F7F3EA;
+    background-image:
+      linear-gradient(to bottom, rgba(43, 40, 36, 0.025) 1px, transparent 1px),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+    background-size: 100% 32px, 180px 180px;
+  }
+
+  .paper-surface-alt {
+    background-color: #EFE9DB;
+    background-image:
+      linear-gradient(to right, rgba(43, 40, 36, 0.022) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(43, 40, 36, 0.022) 1px, transparent 1px),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    background-size: 32px 32px, 32px 32px, 180px 180px;
+  }
+
+  .paper-cover {
+    background-color: #272420;
+    background-image:
+      linear-gradient(to right, rgba(247, 243, 234, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(247, 243, 234, 0.04) 1px, transparent 1px),
+      linear-gradient(135deg, #24211d 0%, #34302b 100%);
+    background-size: 36px 36px, 36px 36px, 100% 100%;
+  }
+
+  .paper-card {
+    background-color: #FBF9F4;
+    border: 1px solid #CFC3AE;
+    box-shadow: 4px 4px 0 0 #E0D7C5;
+  }
+
+  .paper-card-hover {
+    background-color: #FBF9F4;
+    border: 1px solid #CFC3AE;
+    box-shadow: 4px 4px 0 0 #E0D7C5;
+    transition: box-shadow 200ms ease, border-color 200ms ease;
+  }
+
+  .paper-card-hover:hover {
+    border-color: #A89A82;
+    box-shadow: 6px 6px 0 0 #D5C9B4;
+  }
+
+  .paper-slip {
+    background-color: #F3EDE0;
+    border: 1px solid #D6CAB5;
+  }
+
+  .paper-dark-card {
+    background-color: #272420;
+    border: 1px solid #3E3933;
+    box-shadow: 5px 5px 0 0 #D6CAB5;
+  }
+
+  .paper-input {
+    background-color: #FDFCF9;
+    border: 1px solid #C8BCA6;
+    color: #1F1D1A;
   }
 }

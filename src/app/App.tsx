@@ -141,7 +141,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-white text-[#1F2937] font-sans">
+    <div className="min-h-screen bg-[#F7F3EA] text-[#1F1D1A] font-sans">
       <Header
         activeSection={activeSection}
         onNavigate={scrollToSection}
